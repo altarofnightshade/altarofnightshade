@@ -21,7 +21,14 @@ $\color{#8f8bd7}{\textsf{⤷ Call me Solenne, or Sol for short, although you mig
     <div align= "center">
     $\color{#8f8bd7}{\textsf{any pronouns, as I don't mind}}$
       </details> 
-      <p align="center">
+      <div align= "center">
+        $\color{#8f8bd7}{\textsf{I REALLY LOVE MY WIFE}}$
+        <div align= "center">
+          $\color{#8f8bd7}{\textsf{https://github.com/D3V0TION}}$
+          
+      
+      
+  <p align="center">
 <div align="center">
 <details>
   <summary>
@@ -30,6 +37,11 @@ $\color{#8f8bd7}{\textsf{⤷ Call me Solenne, or Sol for short, although you mig
 </p>
 <p align="center">
   $${\Large\color{#8f8bd7}\textbf{ -pt-inferno ! }}$$
+  <p align="center">
+    LAYER 5 : WRATH
+    <div align= "center">
+  <img width="722" height="62" alt="image" src="https://github.com/user-attachments/assets/a8215239-44f2-4269-8ecc-819b6485dd01" />
+
   </details>
       
   <div align= "center">
