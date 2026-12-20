@@ -6,6 +6,9 @@ $\color{#8f8bd7}{\textsf{⤷ Call me Solenne, or Sol for short, although you mig
     $\color{#8f8bd7}{\textsf{c+h appreciated!!}}$
     <p align="center">
       $\color{#8f8bd7}{\textsf{mostly of the time near bakery}}$
+      <p align="center">
+        $\color{#8f8bd7}{\textsf{please dnc or take inspo from my ponies!}}$
+        
     
 <p align="center">
 <div align="center">
