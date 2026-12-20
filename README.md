@@ -22,9 +22,8 @@ $\color{#8f8bd7}{\textsf{⤷ Call me Solenne, or Sol for short, although you mig
     $\color{#8f8bd7}{\textsf{any pronouns, as I don't mind}}$
       </details> 
       <div align= "center">
-        $\color{#8f8bd7}{\textsf{I REALLY LOVE MY WIFE}}$
-        <div align= "center">
-          $\color{#8f8bd7}{\textsf{https://github.com/D3V0TION}}$
+        $\color{#8f8bd7}{\textsf{I REALLY LOVE MY WIFE <3}}$
+        
           
       
       
