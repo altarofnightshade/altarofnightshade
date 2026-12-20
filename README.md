@@ -20,14 +20,11 @@ $\color{#8f8bd7}{\textsf{⤷ Call me Solenne, or Sol for short, although you mig
     $\color{#8f8bd7}{\textsf{and you can use she/her ! You can also use}}$ 
     <div align= "center">
     $\color{#8f8bd7}{\textsf{any pronouns, as I don't mind}}$
-      </details> 
+      </details>
       <div align= "center">
-        $\color{#8f8bd7}{\textsf{I REALLY LOVE MY WIFE <3}}$
         
-          
-      
-      
-  <p align="center">
+  $${\Large\color{#8f8bd7}\textbf{I REALLY LOVE MY WIFE HARU !}}$$
+      <p align="center">
 <div align="center">
 <details>
   <summary>
