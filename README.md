@@ -14,4 +14,25 @@ $\color{#8f8bd7}{\textsf{⤷ Call me Solenne, or Sol for short, although you mig
     $${\Large\color{#8f8bd7}\textbf{⋆.˚ About me ! }}$$
   </summary>
 </p>
+<div align= "center">
+ $\color{#8f8bd7}{\textsf{18 yro , bisexual , fil/eng , genderfluid}}$ 
+  <div align= "center">
+    $\color{#8f8bd7}{\textsf{and you can use she/her ! You can also use}}$ 
+    <div align= "center">
+    $\color{#8f8bd7}{\textsf{any pronouns, as I don't mind}}$
+      </details>
+      <div align= "center">
+        <img width="2000" height="2000" alt="image" src="https://github.com/user-attachments/assets/89d0c203-9b10-4e6b-ab51-89aa06aa7ad6" />
+        <div align= "center">
+          $\color{#8f8bd7}{\textsf{"Paboritong panalangin ko'y ikaw"}}$ 
+          
+        
+
+      
+      
+        
+
+      
+      
+    
       
